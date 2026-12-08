@@ -1,0 +1,14 @@
+# Eclipse
+.classpath
+.project
+.settings/
+/.metadata
+
+# Compiled Java class files
+*.class
+
+# Bin directory for compiled files
+/programs/bin/
+
+# VS Code temp file
+tempCodeRunnerFile.java
